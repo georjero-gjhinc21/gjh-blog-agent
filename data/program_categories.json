@@ -665,20 +665,6 @@
     "method": "llm",
     "raw": "Cybersecurity & Identity"
   },
-  "part_Pop520HqKYzGcD": {
-    "name": "Velory",
-    "network": "partnerstack",
-    "category": "Finance & Accounting",
-    "keywords": [
-      "gjh inc",
-      "velory?utm_medium=partnerstack&utm_source={partner_key}",
-      "velory"
-    ],
-    "vendor_domain": "try.velory.com",
-    "affiliate_url": "https://try.velory.com/tqcdcc1hr36q",
-    "method": "llm",
-    "raw": "Finance & Accounting"
-  },
   "part_2axzKeCggZ3o5H": {
     "name": "VisualCV",
     "network": "partnerstack",
@@ -719,19 +705,6 @@
     "affiliate_url": "https://get.hive.com/4nww91y2gsr7",
     "method": "llm",
     "raw": "Project Management"
-  },
-  "part_WjqchjL0Km2ktX": {
-    "name": "Drip",
-    "network": "partnerstack",
-    "category": "Marketing & CRM",
-    "keywords": [
-      "gjh inc",
-      "drip"
-    ],
-    "vendor_domain": "try.drip.com",
-    "affiliate_url": "https://try.drip.com/4li1ih52geep",
-    "method": "llm",
-    "raw": "Marketing & CRM"
   },
   "part_6wXVh46GUdzQ3l": {
     "name": "Brand24",
@@ -1018,74 +991,6 @@
     "affiliate_url": "https://get.closelyhq.com/rhfbyqvw5geq",
     "method": "llm",
     "raw": "Project Management"
-  },
-  "part_CRPuOml2S03dLA": {
-    "name": "Webydo",
-    "network": "partnerstack",
-    "category": "Communication & Collaboration",
-    "keywords": [
-      "gjh inc",
-      "webydo"
-    ],
-    "vendor_domain": "partners.webydo.com",
-    "affiliate_url": "https://partners.webydo.com/zokqa5ah5xj3",
-    "method": "llm",
-    "raw": "Communication & Collaboration"
-  },
-  "part_PDt1Nf1qG1gAqI": {
-    "name": "SitesGPT.com",
-    "network": "partnerstack",
-    "category": "Marketing & CRM",
-    "keywords": [
-      "sitesgpt.com",
-      "gjh inc",
-      "sitesgpt"
-    ],
-    "vendor_domain": "affiliate.sitesgpt.com",
-    "affiliate_url": "https://affiliate.sitesgpt.com/422edfl2rth5",
-    "method": "llm",
-    "raw": "Marketing & CRM"
-  },
-  "part_pcZIvnMghUaChQ": {
-    "name": "Gusto",
-    "network": "partnerstack",
-    "category": "HR & Payroll",
-    "keywords": [
-      "gjh inc",
-      "gusto"
-    ],
-    "vendor_domain": "get.gusto.com",
-    "affiliate_url": "https://get.gusto.com/703bagjmmd7u",
-    "method": "llm",
-    "raw": "HR & Payroll"
-  },
-  "part_4rRSLA96dVn4Wn": {
-    "name": "Brevo",
-    "network": "partnerstack",
-    "category": "Marketing & CRM",
-    "keywords": [
-      "gjh inc",
-      "brevo",
-      "partnerstack"
-    ],
-    "vendor_domain": "get.brevo.com",
-    "affiliate_url": "https://get.brevo.com/2js3j3bbh0sf",
-    "method": "llm",
-    "raw": "Marketing & CRM"
-  },
-  "part_bwmwISYJHpEwaq": {
-    "name": "Apollo.io",
-    "network": "partnerstack",
-    "category": "Marketing & CRM",
-    "keywords": [
-      "gjh inc",
-      "apollo",
-      "apollo.io"
-    ],
-    "vendor_domain": "get.apollo.io",
-    "affiliate_url": "https://get.apollo.io/ih4fnqi383rj",
-    "method": "llm",
-    "raw": "Marketing & CRM"
   },
   "2181": {
     "name": "Wine Express",
@@ -1425,20 +1330,6 @@
     "affiliate_url": "https://bluehost.sjv.io/c/5873369/795082/11352",
     "method": "llm",
     "raw": "IT & DevOps"
-  },
-  "11575": {
-    "name": "CBD For Life",
-    "network": "impact",
-    "category": "Operations",
-    "keywords": [
-      "wellness",
-      "cbdforlife.us",
-      "cbd for life"
-    ],
-    "vendor_domain": "imp.i295461.net",
-    "affiliate_url": "https://imp.i295461.net/c/5873369/819381/11575",
-    "method": "llm",
-    "raw": "Operations"
   },
   "12108": {
     "name": "Digitrading Hongkong Limited",

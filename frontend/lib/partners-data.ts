@@ -15,17 +15,5 @@ export const partnerProgramsData: PartnerProgram[] = [
     cta: 'Explore ClickUp',
     featured: true,
   },
-  {
-    slug: 'gusto',
-    name: 'Gusto',
-    platform: 'PartnerStack',
-    category: 'HR & Payroll',
-    description: 'Gusto simplifies payroll, benefits, and HR for growing businesses: automated filings, workers comp, and reporting in one place.',
-    excerpt: 'Payroll, benefits, and HR platform built for growing businesses.',
-    keywords: ['payroll', 'HR', 'benefits', 'onboarding', 'small business'],
-    url: 'https://get.gusto.com/703bagjmmd7u',
-    logo: '/partners/gusto.svg',
-    cta: 'Explore Gusto',
-  },
   // Impact.com programs
 ];
