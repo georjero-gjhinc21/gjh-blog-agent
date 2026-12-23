@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import './globals.css'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
+import PublicAnalytics from '@/components/PublicAnalytics'
 
 export const metadata: Metadata = {
   title: 'GJH Consulting — AI-First Partner',
@@ -50,6 +51,7 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
+        <PublicAnalytics />
       </body>
     </html>
   )

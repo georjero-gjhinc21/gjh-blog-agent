@@ -73,7 +73,7 @@ export default function PrivacyPage() {
               <h2 className="text-3xl font-bold text-white mb-4">Cookies Usage</h2>
               <div className="card-modern p-8 bg-surface-highlight border border-white/10">
                 <p className="text-gray-300 leading-relaxed">
-                  We use necessary cookies to ensure the functionality of our website (e.g., session management, analytics). We do not use tracking cookies for profiling.
+                  We use necessary storage to support website functionality. If you allow website analytics, Google Analytics uses cookies to measure public page views. You can decline or change your choice using Analytics preferences at the bottom of the page. Page URLs sent for this measurement exclude query strings and fragments.
                 </p>
               </div>
             </section>
