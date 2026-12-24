@@ -138,9 +138,11 @@ export default function Footer() {
           <div className="flex space-x-6 mt-4 md:mt-0">
             <Link href="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-white transition-colors">Terms of Service</Link>
-            <a href="https://gjh-inc.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Part of GJH Inc</a>
           </div>
         </div>
+        <p className="mt-4 text-center text-sm text-gray-400 md:text-left">
+          Operated by <a href="https://gjh-inc.com" className="hover:text-white transition-colors">GJH CONSULTING SERVICES INC</a> (formerly GJH INC, a California corporation).
+        </p>
       </div>
     </footer>
   )
